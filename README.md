@@ -2,13 +2,13 @@
   <img src="https://media.tenor.com/dVVvVxCTXBMAAAAi/akirambow-smile-person.gif" width="100"/>
 </div>
 
-<h2 align="center">👋 ! I'm Martin.</h2>
+<h2 align="center">👋 !.</h2>
 
-<div id="badges" align="center">
+<!--<div id="badges" align="center">
   <a href="https://piaille.fr/@st4lwolf">
     <img src="https://img.shields.io/badge/mastodon-purple?style=for-the-badge&logo=mastodon&logoColor=white" alt="Mastodon Badge"/>
   </a>
-</div>
+</div>-->
 
 <!-- Stats and Trophies -->
 <table width="100%" align="center">
