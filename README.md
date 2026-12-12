@@ -2,7 +2,7 @@
   <img src="https://media.tenor.com/dVVvVxCTXBMAAAAi/akirambow-smile-person.gif" width="100"/>
 </div>
 
-<h2 align="center">👋 !</h2>
+<!--<h2 align="center">👋 ! I'm Martin.</h2>-->
 
 <!--<div id="badges" align="center">
   <a href="https://piaille.fr/@st4lwolf">
