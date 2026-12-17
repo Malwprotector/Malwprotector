@@ -21,12 +21,12 @@
   </tr>
   <tr>
   <tr>
-    <!-- GitHub Stats -->
+    <!-- GitHub Stats 
     <td>
       <a href="https://github.com/Malwprotector">
         <img src="https://github-readme-stats-fast.vercel.app/api?username=Malwprotector&theme=dark&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" height="200" />
       </a>
-    </td>
+    </td>-->
     <!-- Top Languages -->
     <td>
       <a href="https://github.com/Malwprotector">
@@ -35,12 +35,12 @@
     </td>
   </tr>
   <tr>
-    <!-- GitHub Trophies -->
+    <!-- GitHub Trophies 
     <td colspan="2" align="center">
       <a href="https://github.com/Malwprotector">
         <img src="https://github-profile-trophy.vercel.app/?username=Malwprotector&theme=juicyfresh&title=-Issues,-Reviews" alt="GitHub Trophies" />
       </a>
     </td>
-  </tr>
+  </tr>-->
 </table>
 
